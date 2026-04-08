@@ -1,0 +1,6 @@
+{
+  "task_id": "hard",
+  "title": "Reserve interpolation",
+  "instructions": "Use the Curve sheet to linearly interpolate rates by tenor for each row in Cashflows. Compute Reserve = Cashflow * (1 + interpolated_rate) and write to column D in Cashflows.",
+  "tolerance": 0.01
+}

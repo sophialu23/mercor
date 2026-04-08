@@ -1,0 +1,11 @@
+{
+  "task_id": "medium",
+  "title": "Weighted risk score",
+  "instructions": "In sheet Applicants, compute FinalScore for each row: 0.5*CreditScore + 0.3*IncomeScore + 0.2*StabilityScore. Write values in column E.",
+  "weights": {
+    "CreditScore": 0.5,
+    "IncomeScore": 0.3,
+    "StabilityScore": 0.2
+  },
+  "tolerance": 0.01
+}

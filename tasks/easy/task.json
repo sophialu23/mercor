@@ -1,0 +1,6 @@
+{
+  "task_id": "easy",
+  "title": "Compute total cash flow",
+  "instructions": "In sheet Sheet1, fill column C (Total) for rows 1-10 as Principal + Interest. Do not modify columns A or B.",
+  "tolerance": 0.01
+}
